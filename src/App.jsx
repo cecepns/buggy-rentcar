@@ -7,6 +7,7 @@ import About from './components/About'
 import Pricing from './components/Pricing'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import FloatingWhatsApp from './components/FloatingWhatsApp'
 
 function App() {
   // SEO optimization
@@ -27,13 +28,14 @@ function App() {
   }, [])
 
   return (
-    <div className="App">
+    <div className="App overflow-x-hidden">
       <Navbar />
       <Hero />
       <About />
       <Pricing />
       <Contact />
       <Footer />
+      <FloatingWhatsApp />
     </div>
   )
 }

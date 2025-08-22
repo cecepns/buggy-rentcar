@@ -8,13 +8,13 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="hero-gradient min-h-screen flex items-center pt-16"
+      className="hero-gradient min-h-screen flex items-center pb-14 md:pb-0 pt-24 md:pt-16"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div
-            className="text-white"
+            className="text-white order-2 lg:order-1"
             data-aos="fade-right"
             data-aos-duration="1000"
           >
@@ -23,7 +23,7 @@ const Hero = () => {
               <span className="block text-yellow-300">Virendra Buggy</span>
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-blue-100 leading-relaxed">
-              Discover the beauty of Bali's hidden gem with our premium buggy
+              Discover the beauty of Bali&apos;s hidden gem with our premium buggy
               rental service. Adventure awaits you in paradise!
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -48,21 +48,21 @@ const Hero = () => {
 
           {/* Image */}
           <div
-            className="relative"
+            className="relative order-1 lg:order-2"
             data-aos="fade-left"
             data-aos-duration="1000"
             data-aos-delay="200"
           >
             <div className="relative z-10">
-                          <img
-              src={HeroImage}
-              alt="Virendra Buggy - Professional 4-6 seater buggy for Nusa Lembongan island exploration"
-              className="rounded-2xl shadow-2xl w-full h-[550px] object-cover"
-              loading="eager"
-              width="600"
-              height="550"
-            />
-              <div className="absolute -bottom-6 -right-6 bg-yellow-400 text-gray-900 p-6 rounded-2xl shadow-xl">
+              <img
+                src={HeroImage}
+                alt="Virendra Buggy - Professional 4-6 seater buggy for Nusa Lembongan island exploration"
+                className="rounded-2xl shadow-2xl w-full h-full md:h-[550px] object-cover"
+                loading="eager"
+                width="600"
+                height="550"
+              />
+              <div className="absolute -bottom-6 -right-2 md:-right-6 bg-yellow-400 text-gray-900 p-6 rounded-2xl shadow-xl">
                 <div className="text-2xl font-bold">4-6</div>
                 <div className="text-sm">Seater Available</div>
               </div>

@@ -99,13 +99,6 @@ const Contact = () => {
               </p>
               
               <div className="space-y-4">
-                <button 
-                  onClick={handleWhatsAppClick}
-                  className="w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold px-8 py-4 rounded-full text-xl transition-all duration-300 transform hover:scale-105 shadow-lg"
-                >
-                  📱 Chat on WhatsApp
-                </button>
-                
                 <div className="grid grid-cols-2 gap-4 mt-6">
                   <div className="bg-white/20 backdrop-blur-md rounded-xl p-4 text-center">
                     <div className="text-2xl font-bold text-yellow-300">4-6</div>

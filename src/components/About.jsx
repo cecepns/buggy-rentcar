@@ -9,12 +9,12 @@ const About = () => {
             <img 
               src={HeroImage2} 
               alt="Nusa Lembongan Buggy Adventure - Discover hidden paradise with Virendra Buggy rental service" 
-              className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
+              className="rounded-2xl shadow-2xl w-full md:h-[500px] object-cover"
               loading="lazy"
               width="600"
               height="500"
             />
-            <div className="absolute -top-6 -right-6 bg-primary-600 text-white p-6 rounded-2xl shadow-xl">
+            <div className="absolute -top-6 -right-2 md:-right-6 bg-primary-600 text-white p-6 rounded-2xl shadow-xl">
               <div className="text-3xl font-bold">5+</div>
               <div className="text-sm">Years Experience</div>
             </div>
