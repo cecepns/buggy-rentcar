@@ -54,11 +54,14 @@ const Hero = () => {
             data-aos-delay="200"
           >
             <div className="relative z-10">
-              <img
-                src={HeroImage}
-                alt="Buggy Adventure"
-                className="rounded-2xl shadow-2xl w-full h-[550px] object-cover"
-              />
+                          <img
+              src={HeroImage}
+              alt="Virendra Buggy - Professional 4-6 seater buggy for Nusa Lembongan island exploration"
+              className="rounded-2xl shadow-2xl w-full h-[550px] object-cover"
+              loading="eager"
+              width="600"
+              height="550"
+            />
               <div className="absolute -bottom-6 -right-6 bg-yellow-400 text-gray-900 p-6 rounded-2xl shadow-xl">
                 <div className="text-2xl font-bold">4-6</div>
                 <div className="text-sm">Seater Available</div>

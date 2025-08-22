@@ -1,0 +1,21 @@
+{
+  "name": "Virendra Buggy - Nusa Lembongan Buggy Rental",
+  "short_name": "Virendra Buggy",
+  "description": "Premium buggy rental service in Nusa Lembongan, Bali. Explore the island with our professional 4-6 seater buggies.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e40af",
+  "theme_color": "#1e40af",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "transportation", "tourism"],
+  "lang": "en",
+  "dir": "ltr"
+}
